@@ -1,0 +1,33 @@
+[project]
+name = "langgraph-hands-on"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.30",
+    "langchain-anthropic>=0.3.22",
+    "langchain-ollama>=0.3.10",
+    "langgraph>=0.6.11",
+    "python-dotenv>=1.2.1",
+]
+
+[project.scripts]
+langgraph-hands-on = "langgraph_hands_on:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.31.0",
+    "langgraph-cli[inmem]>=0.4.3",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.12"
+extraPaths = ["src"]
+
