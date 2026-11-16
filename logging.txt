@@ -1,0 +1,8 @@
+Your Conversation Log:
+You: hii
+AI: Hi! How are you today? Is there something I can help you with or would you like to chat?
+
+You: exis
+AI: It seems like you typed "exis" but didn't finish your message. Would you like to share what's on your mind? I'm here to listen and help if I can.
+
+End of Conversation
